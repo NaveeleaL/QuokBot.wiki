@@ -1,6 +1,6 @@
 # Events guide
 
-QuokBot can thank people in chat for follows, subs, resubs, gifted subs, bits and raids.
+QuokBot can thank people in chat for follows, subs, resubs, gifted subs, bits, raids and watch streaks.
 
 ## Set it up
 
@@ -23,6 +23,7 @@ QuokBot can thank people in chat for follows, subs, resubs, gifted subs, bits an
 | Gifted subs | `{gifter}`, `{count}`, `{recipients}` |
 | Bits | `{name}`, `{bits}` |
 | Raid | `{name}`, `{viewers}` |
+| Watch streak | `{name}`, `{streak}` |
 
 `{channel}` works everywhere. German placeholder names (`{kanal}`, `{monate}` …) work too.
 
@@ -38,5 +39,6 @@ A raid with 80 viewers gets the second message, because the most precise reactio
 ## Tips
 
 - **Follows** are only visible to moderators of that channel. Everything else works without mod rights.
+- **Watch streaks** only show up when a viewer clicks "Share" on their streak in chat. Example: *from 10* → `{name} has watched {streak} streams in a row, you're amazing! <3`
 - QuokBot waits 1–3 seconds before replying, and keeps the minimum gap you set under **Timing**, so a wave of gifted subs doesn't flood the chat.
 - Use the emote button next to the message to insert Twitch and 7TV emotes of the channel.
